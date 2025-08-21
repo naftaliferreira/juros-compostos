@@ -1,59 +1,57 @@
-# JurosCompostos
+# Calculadora de Juros Compostos
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.0.
+Este é um aplicativo de planejamento financeiro construído com Angular que simula o crescimento de investimentos através do cálculo de juros compostos. O projeto tem como objetivo principal ajudar os usuários a visualizarem o potencial de seus rendimentos ao longo do tempo, resolvendo a dor de cabeça de cálculos financeiros manuais.
 
-## Development server
+## Tecnologias
 
-To start a local development server, run:
+- **Angular**: Framework JavaScript para a construção da interface de usuário, utilizando a arquitetura de **Componentes Standalone**.
+- **TypeScript**: Adiciona tipagem estática, garantindo um código mais seguro e robusto.
+- **CSS**: Utilizado para a estilização da interface, com um design limpo e moderno que transmite clareza e confiança.
 
-```bash
-ng serve
-```
+## Funcionalidades
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- **Cálculo de Juros Compostos**: Calcula o montante final e o total de juros com base no capital inicial, taxa de juros e tempo de aplicação.
+- **Formulário Interativo**: Campos de entrada para dados de investimento conectados diretamente à lógica da aplicação via `ngModel`.
+- **Exibição Condicional**: O resultado do cálculo é exibido na tela somente após o usuário inserir os dados e clicar no botão "Calcular".
+- **Design Responsivo**: A interface é centralizada e se adapta bem a diferentes tamanhos de tela.
 
-## Code scaffolding
+## Como Executar o Projeto
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Para rodar a aplicação localmente, siga os seguintes passos no seu terminal:
 
-```bash
-ng generate component component-name
-```
+1.  Navegue até o diretório do projeto:
+    ```bash
+    cd juros-compostos
+    ```
+2.  Instale as dependências (caso ainda não tenha feito):
+    ```bash
+    npm install
+    ```
+3.  Inicie o servidor de desenvolvimento:
+    ```bash
+    ng serve
+    ```
+A aplicação estará disponível em `http://localhost:4200/`.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## Estrutura do Projeto
 
-## Building
+- **`src/app/app.ts`**: Contém a lógica principal da calculadora, incluindo as variáveis de estado e a função `calcularJuros()`.
+- **`src/app/app.html`**: Define a estrutura do formulário de entrada e a área de exibição dos resultados.
+- **`src/app/app.css`**: Responsável por toda a estilização da aplicação, incluindo o layout centralizado.
+- **`src/main.ts`**: O ponto de entrada da aplicação que inicializa o `AppComponent`.
 
-To build the project run:
+## Funcionalidades Futuras
 
-```bash
-ng build
-```
+O projeto pode ser expandido para incluir as seguintes funcionalidades:
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+1.  **Gráfico de Projeção**: Adicionar um gráfico que ilustra visualmente o crescimento do capital ao longo dos anos.
+2.  **Variações de Período**: Incluir opções para diferentes períodos de capitalização (mensal, trimestral, semestral), além da anual.
+3.  **Salvar Simulações**: Permitir que o usuário salve e acesse simulações anteriores.
 
-## Running unit tests
+---
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+## Detalhe do projeto
 
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+![imagem do projeto](./src/media/image/Captura.png)
